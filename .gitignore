@@ -1,0 +1,15 @@
+# Ignore environment variables
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+venv/
+
+# Ignore node modules (if frontend uses npm)
+node_modules/
+
+# Ignore VS Code settings
+.vscode/
